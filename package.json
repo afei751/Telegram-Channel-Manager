@@ -1,0 +1,12 @@
+{
+  "name": "afei-channel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "deploy": "node deploy.mjs"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "0.3.0"
+  }
+}

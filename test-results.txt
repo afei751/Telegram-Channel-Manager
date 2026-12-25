@@ -1,0 +1,133 @@
+OK owner
+OK bind
+OK template
+OK manual
+OK auto + duplicate delivery
+OK media group
+OK private link
+OK bad link
+OK unsafe url
+OK batch + double click
+OK ask
+OK stale confirm
+OK permission lost
+OK forwarded unknown buttons
+OK message size
+OK normal word ending
+OK backup restore
+OK caption + format
+OK repeat footer
+OK remove tracked footer
+OK unknown footer protected
+OK existing buttons
+OK config changed after preview
+OK wrong restore order
+OK forwarding and explicitly replacing
+OK unauthorized callback
+OK multiple pieces
+OK screenshot
+OK public domain
+OK diagnostic
+OK publish
+OK cancel publication
+OK photo
+OK rewrite with remove #6
+OK animated icon fields
+OK icon capture from menu
+OK icon fallback
+OK bulk emoji offset
+OK same photo
+OK size limit
+OK batch through menu
+OK two owners on same backing store
+OK other private chat cannot export
+OK foreign backup blocked
+OK revoked access: no draft
+OK all writes scoped
+OK cloud home
+OK legacy menu disabled
+OK legacy jobs disabled
+OK batch options
+OK photo correction and stale button
+OK abort modified source
+OK template removal needs confirmation
+OK help
+OK no channel deletion calls
+OK invite only
+OK no operator bypass
+OK ordinary member cannot bind
+OK bind second owner
+OK parallel edits
+OK separate backups
+OK parallel publications
+OK routing by channel not sender
+OK private ACL changes
+OK rate limits independent
+OK transfer before confirm
+OK new owner without previous templates
+OK tampered restore cannot take channel
+OK reject forged callback
+OK clear only current user
+OK forwarded admin command blocked
+OK admin command does not fire during composition
+OK public requires explicit confirmation
+OK legacy channel works without binding
+OK lost role cannot enable auto
+OK discover two admins independently
+OK editor can edit but cannot publish
+OK publisher cannot edit
+OK one automatic rule per channel
+OK revocation clears automatic rule
+OK link without prior binding
+OK copy cross channel and reject duplicate
+OK forward original
+OK skip changed post
+OK check permission again
+OK range refresh and stale preview
+OK recent index ignores duplicates and albums
+OK photo caption with footer and button
+OK public post URL parsed as username
+OK private post URL parsed as numeric ID
+OK invite rejected, unknown channel retry and forward
+OK select, toggle, recompose, post once to each and report private link
+OK recheck each destination, skip revoked channel
+OK cancel invalidates selection
+OK update original keyboard in place
+OK closed signup preserves private registrations
+OK denial survives reopening and data migration
+OK legacy records restored in pages, hints not enrolled
+OK legacy login while closed without operator interaction
+OK only owner can run or see administration commands
+OK stats exclude disabled and owner
+OK one preview message includes controls; channel receives only intended buttons
+OK slow preview delivery does not block immediate confirmation
+OK Telegram 429 keeps draft and /preview restores same revision
+OK photo preview combines media with controls; plain channel post excludes controls
+OK expired running lease recovered, active one respected; read-only recovery works under lock
+OK old lock expiry race null after zero retries correctly
+OK unlock transient failure retried and never clears successor
+OK delayed multi-channel delivery: duplicate confirm blocked, status remains available
+OK concurrent confirmations only publish once
+OK read-only draft recovery respects ACL and per-account scope
+OK callback ack lag cannot lock an already delivered prompt
+OK recovered preview cannot reissue confirmation after original was submitted
+OK in-flight old release cannot overwrite a newer draft
+OK repost picker starts empty, deselect, retain, stale buttons ignored
+OK repost toggles update existing Telegram message
+OK specified copy identical content and templates; two destinations, no accidental source
+OK random forwards use identical numbers, preserve targets on reroll and reject stale confirmation
+OK repost skip destination revoked after preview; others receive batch
+OK withdrawn origin permission blocks entire batch
+OK repost changed original omitted in every destination
+OK repost delivery error isolated to first destination
+OK repost 429 stops remaining sends with no automatic retry
+OK cancel multi repost makes old send button unusable
+OK 50 channel publisher: select all across pages and deselect individual or clear
+OK 50 channel publish once, one summary and one identity lookup
+OK 50 channel repost all pages, clear, all except source
+OK previous targets opt-in, independent per flow and user, omit unbound IDs
+OK rapid repeated all and clear update private panel without extra messages
+OK random repost all except source from shared picker
+OK long duplicate names fit Telegram message and callback sizes
+OK unchanged panel is silent; private message missing falls back to send
+132 tests
